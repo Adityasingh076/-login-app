@@ -1,0 +1,15 @@
+# Dependencies
+Login Backend/node_modules/
+node_modules/
+
+# Environment variables
+Login Backend/.env
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
